@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-tertiary: var(--tertiary);
+  --color-neon: var(--neon);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Unbounded', system-ui, sans-serif;
+}
+
+:root {
+  --radius: 1rem;
+  --background: oklch(0.13 0.04 295);
+  --foreground: oklch(0.98 0.01 295);
+  --card: oklch(0.17 0.05 295);
+  --card-foreground: oklch(0.98 0.01 295);
+  --popover: oklch(0.17 0.05 295);
+  --popover-foreground: oklch(0.98 0.01 295);
+  --primary: oklch(0.68 0.27 350);
+  --primary-foreground: oklch(0.99 0.01 295);
+  --secondary: oklch(0.55 0.28 295);
+  --secondary-foreground: oklch(0.99 0.01 295);
+  --tertiary: oklch(0.80 0.18 220);
+  --neon: oklch(0.93 0.20 105);
+  --muted: oklch(0.22 0.05 295);
+  --muted-foreground: oklch(0.78 0.03 295);
+  --accent: oklch(0.55 0.28 295);
+  --accent-foreground: oklch(0.99 0.01 295);
+  --destructive: oklch(0.65 0.24 25);
+  --border: oklch(0.30 0.06 295);
+  --input: oklch(0.22 0.05 295);
+  --ring: oklch(0.68 0.27 350);
+}
+
+.dark {
+  --background: oklch(0.13 0.04 295);
+  --foreground: oklch(0.98 0.01 295);
+  --card: oklch(0.17 0.05 295);
+  --card-foreground: oklch(0.98 0.01 295);
+  --popover: oklch(0.17 0.05 295);
+  --popover-foreground: oklch(0.98 0.01 295);
+  --primary: oklch(0.68 0.27 350);
+  --primary-foreground: oklch(0.99 0.01 295);
+  --secondary: oklch(0.55 0.28 295);
+  --secondary-foreground: oklch(0.99 0.01 295);
+  --tertiary: oklch(0.80 0.18 220);
+  --neon: oklch(0.93 0.20 105);
+  --muted: oklch(0.22 0.05 295);
+  --muted-foreground: oklch(0.78 0.03 295);
+  --accent: oklch(0.55 0.28 295);
+  --accent-foreground: oklch(0.99 0.01 295);
+  --destructive: oklch(0.70 0.20 25);
+  --border: oklch(0.30 0.06 295);
+  --input: oklch(0.22 0.05 295);
+  --ring: oklch(0.68 0.27 350);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}

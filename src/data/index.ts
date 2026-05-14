@@ -1,0 +1,12 @@
+export { navData } from './nav.data';
+export { heroData } from './hero.data';
+export { classesData } from './classes.data';
+export { instructorsData } from './instructors.data';
+export { firstClassData } from './firstClass.data';
+export { testimonialsData } from './testimonials.data';
+export { galleryData } from './gallery.data';
+export { footerData } from './footer.data';
+export { aboutData } from './about.data';
+export { contactData } from './contact.data';
+export { whatsappData } from './whatsapp.data';
+export { seoData } from './seo.data';
